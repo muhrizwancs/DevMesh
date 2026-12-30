@@ -1,0 +1,6 @@
+{
+  "name": "DevMesh – Developer Integration Studio",
+  "description": "Connect APIs, build visual workflows, execute integrations via a C# ASP.NET Core backend, and inspect every request and execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
